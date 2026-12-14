@@ -11,9 +11,13 @@ h1,h2,h3,h4,p,ul,li{
  margin:0;
  padding:0;
 }
+/* Webページのセンタリング　CSS */
+#wrap{
+ width:980px;
+ margin:0 auto;
+}
 /* ヘッダー　CSS */
 header{
- width:980px;
  color:brown;
  background-color:bisque;
  overflow:hidden;
@@ -57,11 +61,11 @@ nav a:hover{
  font-weight:bold;
  background-image:url(../Images/silvar.png);
 }
- /* メインコンテンツ　css*/
+ /* メインコンテンツ　css */
 main{
- width:960px;
  padding-top:20px;
- padding-bottom20px;
+ padding-left:20px;
+ padding-bottom:20px;
  background-color:antiquewhite;
  overflow:hidden;
 }
@@ -84,18 +88,54 @@ h3{
  line-height:70px;
  text-align:center;
  color:darkred;
- background-image:url(../Images/silver-h2.png);
-}
-h3{
- width:220px;
- height:70px;
- margin-top:20px;
- margin-bottom:20px;
- font-size:20px;
- line-height:70px;
- text-align:center;
- color:darkred;
  background-image:url(../Images/frame.png);
  float:left;
+}
+.margin_p{
+ margin-top:45px;
+ margin-left:20px;
+ color:brown;
+ float:left;
+}
+#picup_img{
+ clear:both;
+ margin-right:20px;
+ float:left;
+}
+#picup_p{
+ width:440px;
+ height:280px;
+ padding:10px;
+ margin-right:20px;
+ border-radius:10px;
+ background-color:burlywood;
+ float:left;
+}
+h4{
+ width:200px;
+ height:60px;
+ margin-bottom:10px;
+ font-size:20px;
+ line-height:60px;
+ color:darkred;
+ text-align:center;
+ border-radius:10px;
+ background-image:url(../Images/goldpanel.png);
+}
+#classic{clear:both;}
+.sweets{
+ width:280px;
+ padding:10px;
+ margin-right:20px;
+ border-radius:10px;
+ background-color:burlywood;
+ float:left;
+}
+/* フッター　CSS */
+footer{
+ clear:both;
+ padding:20px;
+ text-align:right;
+ background-color:bisque;
 }
 
