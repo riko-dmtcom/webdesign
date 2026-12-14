@@ -6,6 +6,11 @@
    background-image:url(../Images/gold_back.jpg);
    background-repeat:repeat-y;
  }
+/* リセット　CSS */
+h1,h2,h3,h4,p,ul,li{
+ margin:0;
+ padding:0;
+}
 /* ヘッダー　CSS */
 header{
  width:980px;
